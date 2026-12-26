@@ -109,3 +109,7 @@ The following six proofs were submitted to the Goldbach platform and passed Leck
 ## v0.1.60 additions (2026-12-26)
 - GbWork/Misc/TriDy17.lean (3.4 KB, EXIT=0, zero sorry): auxiliary lemmas col_zero and 
 ow_centered_bound from the analysis of the triangle-log-saving dy batch (dy01–dy21 are deep analytic statements, not finite combinatorics; no target proved).
+
+
+## 2026-12-26 work log
+- Added [docs/NOTES_2026-12-26.en.md](docs/NOTES_2026-12-26.en.md) (Chinese: [docs/NOTES_2026-12-26.zh-CN.md](docs/NOTES_2026-12-26.zh-CN.md)): the 8 accepted Collatz proofs (201 points), the Lean partial results added (Atg*, RoughShiftObstruction, SunHessian1/2, AntimagicBiregularReduction, GoldbachNew*, TriDy17) and the Python-only determinations (ol02 full recount etc.).

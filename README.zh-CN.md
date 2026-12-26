@@ -102,3 +102,7 @@ UnfairBinaryMonic 链说明：deg=7 的组件（文件 12、13、14、16、17RP1
 ## v0.1.60 增补（2026-12-26）
 - GbWork/Misc/TriDy17.lean（3.4 KB，EXIT=0，零 sorry）：triangle-log-saving dy 批分析中的辅助引理 col_zero、
 ow_centered_bound（dy01–dy21 属深度解析题，非有限组合；未证出目标）。
+
+
+## 2026-12-26 工作日志（中文）
+- 新增中文文档 [docs/NOTES_2026-12-26.zh-CN.md](docs/NOTES_2026-12-26.zh-CN.md)（英文镜像 [docs/NOTES_2026-12-26.en.md](docs/NOTES_2026-12-26.en.md)）：当日平台已接受的 8 道 Collatz 证明（201 分）、写入仓库的 Lean 部分结果（Atg*、RoughShiftObstruction、SunHessian1/2、AntimagicBiregularReduction、GoldbachNew*、TriDy17）与仅用 Python 证书的判定结果（ol02 全量计数等）。
