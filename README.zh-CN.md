@@ -106,3 +106,7 @@ ow_centered_bound（dy01–dy21 属深度解析题，非有限组合；未证出
 
 ## 2026-12-26 工作日志（中文）
 - 新增中文文档 [docs/NOTES_2026-12-26.zh-CN.md](docs/NOTES_2026-12-26.zh-CN.md)（英文镜像 [docs/NOTES_2026-12-26.en.md](docs/NOTES_2026-12-26.en.md)）：当日平台已接受的 8 道 Collatz 证明（201 分）、写入仓库的 Lean 部分结果（Atg*、RoughShiftObstruction、SunHessian1/2、AntimagicBiregularReduction、GoldbachNew*、TriDy17）与仅用 Python 证书的判定结果（ol02 全量计数等）。
+
+
+## v0.1.61 增补（2026-12-27）
+- GbWork/Misc/TriRlrvJet.lean（2.4 KB，EXIT=0，零 sorry）：triangle-log-saving rl/rv 批分析中的 cell-score 引理——	erm_eq、singleton_off、simple_zero_off、double_zero_off、double_zero_nonneg、double_zero_pos（单零点贡献 0；二重零点贡献 2 * sum ||w_j||^2 >= 0，某权非零则严格 >0）。

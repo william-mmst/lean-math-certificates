@@ -113,3 +113,7 @@ ow_centered_bound from the analysis of the triangle-log-saving dy batch (dy01–
 
 ## 2026-12-26 work log
 - Added [docs/NOTES_2026-12-26.en.md](docs/NOTES_2026-12-26.en.md) (Chinese: [docs/NOTES_2026-12-26.zh-CN.md](docs/NOTES_2026-12-26.zh-CN.md)): the 8 accepted Collatz proofs (201 points), the Lean partial results added (Atg*, RoughShiftObstruction, SunHessian1/2, AntimagicBiregularReduction, GoldbachNew*, TriDy17) and the Python-only determinations (ol02 full recount etc.).
+
+
+## v0.1.61 additions (2026-12-27)
+- GbWork/Misc/TriRlrvJet.lean (2.4 KB, EXIT=0, zero sorry): cell-score lemmas from the analysis of the triangle-log-saving rl/rv batch — 	erm_eq, singleton_off, simple_zero_off, double_zero_off, double_zero_nonneg, double_zero_pos (a simple zero contributes 0; a double zero contributes 2 * sum ||w_j||^2 >= 0, strictly positive if some weight is nonzero).
