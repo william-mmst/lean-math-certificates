@@ -110,3 +110,8 @@ ow_centered_bound（dy01–dy21 属深度解析题，非有限组合；未证出
 
 ## v0.1.61 增补（2026-12-27）
 - GbWork/Misc/TriRlrvJet.lean（2.4 KB，EXIT=0，零 sorry）：triangle-log-saving rl/rv 批分析中的 cell-score 引理——	erm_eq、singleton_off、simple_zero_off、double_zero_off、double_zero_nonneg、double_zero_pos（单零点贡献 0；二重零点贡献 2 * sum ||w_j||^2 >= 0，某权非零则严格 >0）。
+
+
+## v0.1.62 增补（2026-12-27）
+- GbWork/Misc/Ig03Partial.lean（18 KB，EXIT=0，零 sorry）：triangle-log-saving 题 IG03 的部分结果——LambdaP_le_log_sq、bs_LambdaP_sub_one_le、Ssum_abs_le_of_pointwise、S_LambdaP_abs_le（正确的 O(N² log⁴ N) 界）及条件定理 
+o_dense_power_excess_of_linear_bound。上一轮对 IG03 的反驳被核查出有漏洞（三角形和 S 只有 O(N² log⁴ N)，不是 O(N log⁴ N)）；IG03 仍 open。

@@ -117,3 +117,8 @@ ow_centered_bound from the analysis of the triangle-log-saving dy batch (dy01–
 
 ## v0.1.61 additions (2026-12-27)
 - GbWork/Misc/TriRlrvJet.lean (2.4 KB, EXIT=0, zero sorry): cell-score lemmas from the analysis of the triangle-log-saving rl/rv batch — 	erm_eq, singleton_off, simple_zero_off, double_zero_off, double_zero_nonneg, double_zero_pos (a simple zero contributes 0; a double zero contributes 2 * sum ||w_j||^2 >= 0, strictly positive if some weight is nonzero).
+
+
+## v0.1.62 additions (2026-12-27)
+- GbWork/Misc/Ig03Partial.lean (18 KB, EXIT=0, zero sorry): partial results for the triangle-log-saving task IG03 — LambdaP_le_log_sq, bs_LambdaP_sub_one_le, Ssum_abs_le_of_pointwise, S_LambdaP_abs_le (the correct O(N^2 log^4 N) bound) and the conditional 
+o_dense_power_excess_of_linear_bound. The earlier refutation attempt of IG03 was found flawed (the triangle sum S is only O(N^2 log^4 N), not O(N log^4 N)); IG03 remains open.
