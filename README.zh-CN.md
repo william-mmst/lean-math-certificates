@@ -115,3 +115,7 @@ ow_centered_bound（dy01–dy21 属深度解析题，非有限组合；未证出
 ## v0.1.62 增补（2026-12-27）
 - GbWork/Misc/Ig03Partial.lean（18 KB，EXIT=0，零 sorry）：triangle-log-saving 题 IG03 的部分结果——LambdaP_le_log_sq、bs_LambdaP_sub_one_le、Ssum_abs_le_of_pointwise、S_LambdaP_abs_le（正确的 O(N² log⁴ N) 界）及条件定理 
 o_dense_power_excess_of_linear_bound。上一轮对 IG03 的反驳被核查出有漏洞（三角形和 S 只有 O(N² log⁴ N)，不是 O(N log⁴ N)）；IG03 仍 open。
+
+## v0.1.63 增补（2026-12-27）
+- GbWork/Misc/TriRlrvStab.lean（13 KB，EXIT=0，零 sorry）：triangle-log-saving RL02 的部分结果——summable_J、norm_term、norm_band_diff_le（对 J(c,d,a) = sum_j c_j exp(i(d_j + j a))，有 ‖J(a+iy) − J(a)‖ ≤ 2|y| M1，M1 = sum_j j ‖c_j‖ exp(2 j δ₀)）以及 band_lower_bound（若实轴上 ‖J(c,d,a)‖ ≥ η > 0，则当 |y| ≤ min δ₀ (η/(4 M1)) 时 ‖J(c,d,a+iy)‖ ≥ η/2）。这只是第一条一致无零带引理，RL02 本身仍 open。
+- GbWork/Misc/TriDm5Double.lean（5.8 KB，EXIT=0，零 sorry）：DM02 半目标平方引理的计数核心——cnt_double_even_even、cnt_double_even_odd、cnt_double_odd、mul_succ_modEq_self、two_mul_injective 及 double_same（若 P,Q 对 1..M 及 M < d < 2M 的奇数 d 余类计数匹配，则 2P,2Q 对一切 n ≤ 2M 匹配）。DM02 本身仍 open。

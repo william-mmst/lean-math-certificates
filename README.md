@@ -122,3 +122,7 @@ ow_centered_bound from the analysis of the triangle-log-saving dy batch (dy01–
 ## v0.1.62 additions (2026-12-27)
 - GbWork/Misc/Ig03Partial.lean (18 KB, EXIT=0, zero sorry): partial results for the triangle-log-saving task IG03 — LambdaP_le_log_sq, bs_LambdaP_sub_one_le, Ssum_abs_le_of_pointwise, S_LambdaP_abs_le (the correct O(N^2 log^4 N) bound) and the conditional 
 o_dense_power_excess_of_linear_bound. The earlier refutation attempt of IG03 was found flawed (the triangle sum S is only O(N^2 log^4 N), not O(N log^4 N)); IG03 remains open.
+
+## v0.1.63 additions (2026-12-27)
+- GbWork/Misc/TriRlrvStab.lean (13 KB, EXIT=0, zero sorry): partial result towards triangle-log-saving RL02 — summable_J, norm_term, norm_band_diff_le (for J(c,d,a) = sum_j c_j exp(i(d_j + j a)), ‖J(a+iy) − J(a)‖ ≤ 2|y| M1 with M1 = sum_j j ‖c_j‖ exp(2 j δ₀)) and band_lower_bound (if ‖J(c,d,a)‖ ≥ η > 0 on the real axis, then ‖J(c,d,a+iy)‖ ≥ η/2 whenever |y| ≤ min δ₀ (η/(4 M1))). This is only the first uniform zero-free band lemma; RL02 itself remains open.
+- GbWork/Misc/TriDm5Double.lean (5.8 KB, EXIT=0, zero sorry): counting core of the DM02 half-target squaring lemma — cnt_double_even_even, cnt_double_even_odd, cnt_double_odd, mul_succ_modEq_self, two_mul_injective and double_same (if P,Q have matching residue counts for 1..M and for odd d with M < d < 2M, then 2P,2Q match for all n ≤ 2M). DM02 itself remains open.
